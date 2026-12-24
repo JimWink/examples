@@ -3,7 +3,7 @@
 
 # Use a class when you need to encapsulate behavior and data together. Classes are ideal for creating objects that have both state (attributes) and behavior (methods).
 
-# In[1]:
+# In[11]:
 
 
 from decimal import Decimal
@@ -28,7 +28,7 @@ print(f"${cart.total():.2f}")
 
 # A dataclass is a lightweight alternative to a class. It’s perfect for scenarios where you need to group related data but don’t need much behavior.
 
-# In[2]:
+# In[10]:
 
 
 from dataclasses import dataclass
@@ -48,7 +48,7 @@ print(f"${item.price:.2f}")
 
 # Use a function for stateless operations: tasks that don’t require maintaining state over time and can be performed independently.
 
-# In[3]:
+# In[14]:
 
 
 def calculate_discounted_price(price: Decimal, discount: Decimal) -> Decimal:
@@ -61,7 +61,7 @@ print(f"${discounted_price:.2f}")
 
 # Often, you’ll use these together for a complete solution.
 
-# In[4]:
+# In[18]:
 
 
 from dataclasses import dataclass
